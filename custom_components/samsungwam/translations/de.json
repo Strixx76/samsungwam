@@ -1,0 +1,25 @@
+{
+	"config": {
+		"flow_title": "{name} ({model})",
+		"step": {
+			"user": {
+				"title": "Lautsprecher hinzufügen",
+				"description": "Gib die Daten deines Lautsprechers ein.",
+				"data": {
+					"host": "Host",
+					"port": "Port"
+				}
+			},
+			"confirm": {
+				"description": "Möchtest du den Lautsprecher {name} (Modell {model}) hinzufügen?"
+			}
+		},
+		"abort": {
+			"already_configured": "Lautsprecher bereits hinzugefügt",
+			"already_in_progress": "Die Einrichtung läuft bereits",
+			"cannot_connect": "Verbindung fehlgeschlagen",
+			"no_serial": "Seriennummer fehlt.",
+			"not_supported": "Modell wird nicht unterstützt."
+		}
+	}
+}
